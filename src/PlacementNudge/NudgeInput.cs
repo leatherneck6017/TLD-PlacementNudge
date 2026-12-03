@@ -25,9 +25,12 @@ namespace PlacementNudge
                 return;
 
             var pm = GameManager.GetPlayerManagerComponent();
-            if (pm == null || !pm.IsInMeshPlacementMode() || pm.GetObjectToPlace() == null || Blocked())
+            var go = pm != null && pm.IsInMeshPlacementMode() ? pm.GetObjectToPlace() : null;
+            if (pm == null || go == null || Blocked() || ArchitectLink.IsPiece(go))
             {
                 Array.Clear(s_next, 0, s_next.Length);
+                if (ArchitectLink.IsPiece(go))
+                    Nudge.Clear();
                 return;
             }
 

@@ -6,6 +6,8 @@ The first nudge freezes the item where the game had it, so it stops following wh
 
 Placement Nudge works with the game's normal placement, and it's built to sit on top of [PerfectPlacement](https://www.nexusmods.com/thelongdark/mods/125) too. With PerfectPlacement installed, a carried group of items or the items sitting on a piece of furniture you're moving come along with your nudges. PerfectPlacement is optional. It isn't changed or included in any way.
 
+It works fine alongside [Safehouse Customization Plus](https://github.com/HAHAYOUDEAD/SafehouseCustomizationPlus): holding SPRINT to lift placing restrictions still works as usual.
+
 ## Features
 
 - Arrow keys move the item forward, back, left and right, relative to where you're looking.
@@ -19,12 +21,17 @@ Placement Nudge works with the game's normal placement, and it's built to sit on
 - Cooking spots on stoves and fires are left alone, since the game puts items exactly on them.
 - Items can't be pushed more than 1 m from the spot the game picked.
 
+## Architect
+
+You can install this alongside [Architect](https://github.com/HAHAYOUDEAD/Architect). Architect's nudge is for its own building pieces, and Placement Nudge is for regular items and furniture. Architect's nudge keys start unbound, so they won't overlap unless you set them to the same keys. Placement Nudge leaves Architect's pieces alone while you're placing them, so the two don't fight over a wall or a floor.
+
 ## Requirements
 
 - The Long Dark v2.60
 - MelonLoader 0.7.2
 - [ModSettings](https://github.com/DigitalzombieTLD/ModSettings)
 - Optional but recommended: [PerfectPlacement](https://www.nexusmods.com/thelongdark/mods/125) 0.39.2 or newer
+- Compatible with, but not required: [Safehouse Customization Plus](https://github.com/HAHAYOUDEAD/SafehouseCustomizationPlus) and [Architect](https://github.com/HAHAYOUDEAD/Architect)
 
 ## Installation
 
@@ -68,6 +75,7 @@ Open OPTIONS > MOD SETTINGS > PLACEMENT NUDGE. Settings are saved in `Mods/Place
 
 - Hinterland Studio for creating this amazing game
 - Other TLD modders for inspiration and reference materials
+- Waltz (HAHAYOUDEAD) for [Architect](https://github.com/HAHAYOUDEAD/Architect), whose nudge for building pieces gave me the idea of a nudge for regular placement mode
 - The TLD Modding Discord server for guidance, testing, and feedback
 - Modding Framework and Libraries: MelonLoader, Harmony (HarmonyLib), Il2CppInterop, and ModSettings
 

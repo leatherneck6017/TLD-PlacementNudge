@@ -45,7 +45,7 @@ namespace PlacementNudge
         internal static void OnPositionCheck(PlayerManager pm, ref MeshLocationCategory result)
         {
             var go = pm.GetObjectToPlace();
-            if (go == null)
+            if (go == null || ArchitectLink.IsPiece(go))
             {
                 Clear();
                 return;

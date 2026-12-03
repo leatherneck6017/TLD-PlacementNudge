@@ -16,6 +16,7 @@ namespace PlacementNudge
         public override void OnLateInitializeMelon()
         {
             PerfectPlacementLink.Find();
+            ArchitectLink.Find();
         }
 
         public override void OnUpdate()
