@@ -1,5 +1,8 @@
 # Placement Nudge
 
+[![Total Downloads](https://img.shields.io/github/downloads/leatherneck6017/TLD-PlacementNudge/total.svg?label=total%20downloads)](https://github.com/leatherneck6017/TLD-PlacementNudge/releases)
+[![Latest Downloads](https://img.shields.io/github/downloads/leatherneck6017/TLD-PlacementNudge/latest/total.svg?label=latest%20downloads)](https://github.com/leatherneck6017/TLD-PlacementNudge/releases/latest)
+
 Placement Nudge lets you fine-tune where an item or piece of furniture sits while you're placing it. Line it up with the arrow keys in 1 cm steps (or 5 mm, or 1 mm), raise and lower it with PAGE UP and PAGE DOWN, then put it down where you want it. Hold a key and it keeps moving, hold SHIFT and it moves 5 times as far.
 
 The first nudge freezes the item where the game had it, so it stops following wherever you look and your steps add up. The mouse wheel still turns it while it's frozen. RESET (HOME by default) drops the nudge and lets it follow your view again.
