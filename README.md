@@ -3,6 +3,8 @@
 [![Total Downloads](https://img.shields.io/github/downloads/leatherneck6017/TLD-PlacementNudge/total.svg?label=total%20downloads)](https://github.com/leatherneck6017/TLD-PlacementNudge/releases)
 [![Latest Downloads](https://img.shields.io/github/downloads/leatherneck6017/TLD-PlacementNudge/latest/total.svg?label=latest%20downloads)](https://github.com/leatherneck6017/TLD-PlacementNudge/releases/latest)
 
+<img width="960" height="540" alt="Placement Nudge" src="imgs/PlacementNudge-thumbnail.png" />
+
 Placement Nudge lets you fine-tune where an item or piece of furniture sits while you're placing it. Line it up with the arrow keys in 1 cm steps (or 5 mm, or 1 mm), raise and lower it with PAGE UP and PAGE DOWN, then put it down where you want it. Hold a key and it keeps moving, hold SHIFT and it moves 5 times as far.
 
 The first nudge freezes the item where the game had it, so it stops following wherever you look and your steps add up. The mouse wheel still turns it while it's frozen. RESET (HOME by default) drops the nudge and lets it follow your view again.
@@ -10,6 +12,8 @@ The first nudge freezes the item where the game had it, so it stops following wh
 Placement Nudge works with the game's normal placement, and it's built to sit on top of [PerfectPlacement](https://www.nexusmods.com/thelongdark/mods/125) too. With PerfectPlacement installed, a carried group of items or the items sitting on a piece of furniture you're moving come along with your nudges. PerfectPlacement is optional. It isn't changed or included in any way.
 
 It works fine alongside [Safehouse Customization Plus](https://github.com/HAHAYOUDEAD/SafehouseCustomizationPlus): holding SPRINT to lift placing restrictions still works as usual.
+
+![Nudging a Meat Curing Box into place](imgs/PlacementNudge-demo.gif)
 
 ## Features
 

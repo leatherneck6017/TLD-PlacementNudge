@@ -3,5 +3,10 @@
     <File Path="CHANGELOG.md" />
     <File Path="README.md" />
   </Folder>
+  <Folder Name="/Solution Items/imgs/">
+    <File Path="imgs/PlacementNudge-demo.gif" />
+    <File Path="imgs/PlacementNudge-thumbnail-4k.png" />
+    <File Path="imgs/PlacementNudge-thumbnail.png" />
+  </Folder>
   <Project Path="src/PlacementNudge/PlacementNudge.csproj" />
 </Solution>
