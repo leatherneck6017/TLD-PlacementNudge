@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0 - Unreleased
+## 1.0.0 - 05-Dec-26
 
 - First version of Placement Nudge: fine-tune an item or piece of furniture while you're placing it.
 - Arrow keys move it forward, back, left and right relative to where you're looking. PAGE UP and PAGE DOWN raise and lower it. HOME resets. The numpad (8, 2, 4, 6, 9, 3, 5) works as well.

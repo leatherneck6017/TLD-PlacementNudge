@@ -79,6 +79,7 @@ Open OPTIONS > MOD SETTINGS > PLACEMENT NUDGE. Settings are saved in `Mods/Place
 - Hinterland Studio for creating this amazing game
 - Other TLD modders for inspiration and reference materials
 - Waltz (HAHAYOUDEAD) for [Architect](https://github.com/HAHAYOUDEAD/Architect), whose nudge for building pieces gave me the idea of a nudge for regular placement mode
+- Digitalzombie for [Placing Anywhere](https://github.com/DigitalzombieTLD/tld-placing-anywhere), for the idea of fine height adjustment while placing
 - The TLD Modding Discord server for guidance, testing, and feedback
 - Modding Framework and Libraries: MelonLoader, Harmony (HarmonyLib), Il2CppInterop, and ModSettings
 
