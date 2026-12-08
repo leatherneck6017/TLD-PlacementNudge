@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- Added a fine rotation modifier. Hold SHIFT or CTRL (pick which under FINE ROTATION MODIFIER) while scrolling a nudged item to turn it by the FINE ROTATION ANGLE, 1 degree by default, instead of the normal step.
+- Added a fine rotation modifier. Hold SHIFT, CTRL or ALT (pick which under FINE ROTATION MODIFIER) while scrolling a nudged item to turn it by the FINE ROTATION ANGLE, 1 degree by default, instead of the normal step.
 
 ## 1.0.0 - 05-Dec-26
 

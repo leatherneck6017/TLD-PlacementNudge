@@ -41,9 +41,12 @@ namespace PlacementNudge
             float wheel = Input.mouseScrollDelta.y;
             if (Nudge.Frozen && Mathf.Abs(wheel) > 0.01f)
             {
-                bool fine = s.FineRotationModifier == 1
-                    ? Input.GetKey(KeyCode.LeftControl) || Input.GetKey(KeyCode.RightControl)
-                    : Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift);
+                bool fine = s.FineRotationModifier switch
+                {
+                    1 => Input.GetKey(KeyCode.LeftControl) || Input.GetKey(KeyCode.RightControl),
+                    2 => Input.GetKey(KeyCode.LeftAlt) || Input.GetKey(KeyCode.RightAlt),
+                    _ => Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift)
+                };
                 float step = fine ? s.FineRotationAngle : PerfectPlacementLink.QuarterTurns() ? 90f : pm.m_PlaceMeshMouseWheelRotationDegrees;
                 Nudge.Turn(wheel > 0f ? step : -step);
             }

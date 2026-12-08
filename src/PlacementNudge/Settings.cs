@@ -29,8 +29,8 @@ namespace PlacementNudge
         public bool CheckOverlap = true;
 
         [Name("Fine rotation modifier")]
-        [Description("Hold this key while scrolling to turn a frozen part by the fine rotation angle instead of the normal step, even with PerfectPlacement's 90 degree turns on. SHIFT still makes nudge moves 5 times bigger.")]
-        [Choice("SHIFT", "CTRL")]
+        [Description("Hold this key while scrolling to turn a frozen part by the fine rotation angle instead of the normal step, even with Perfect Placement's 90 degree turns on. SHIFT still makes nudge moves 5 times bigger.")]
+        [Choice("SHIFT", "CTRL", "ALT")]
         public int FineRotationModifier = 0;
 
         [Name("Fine rotation angle")]
