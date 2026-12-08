@@ -28,6 +28,16 @@ namespace PlacementNudge
         [Description("Turns the part red and blocks placing when a nudge pushes it into a wall or other object. Turn off to nudge anywhere the game allowed the first spot.")]
         public bool CheckOverlap = true;
 
+        [Name("Fine rotation modifier")]
+        [Description("Hold this key while scrolling to turn a frozen part by the fine rotation angle instead of the normal step, even with PerfectPlacement's 90 degree turns on. SHIFT still makes nudge moves 5 times bigger.")]
+        [Choice("SHIFT", "CTRL")]
+        public int FineRotationModifier = 0;
+
+        [Name("Fine rotation angle")]
+        [Description("How many degrees each scroll notch turns a frozen part while the fine rotation modifier is held.")]
+        [Slider(0.1f, 15f, 150, NumberFormat = "{0:F1}")]
+        public float FineRotationAngle = 1f;
+
         [Name("Debug log")]
         [Description("Writes nudge diagnostics to the MelonLoader log.")]
         public bool Debug = false;
