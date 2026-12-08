@@ -24,7 +24,7 @@ It works fine alongside [Safehouse Customization Plus](https://github.com/HAHAYO
 - HOME resets the nudge. The numpad works too: 8, 2, 4 and 6 to move, 9 and 3 for up and down, 5 to reset.
 - Only active while you're placing something.
 - The mouse wheel still turns the item after you've nudged it, in the same steps as the game (or Perfect Placement's 90 degree turns when it's on).
-- Hold SHIFT (or CTRL or ALT, if you pick one) while scrolling a nudged item to turn it by a smaller angle, 1 degree by default.
+- Hold SHIFT (or ALT, if you pick it) while scrolling a nudged item to turn it by a smaller angle, 1 degree by default.
 - Nudges keep you honest: if you push an item into a wall or another object it turns red and the game won't let you put it down there. You can turn this check off.
 - Cooking spots on stoves and fires are left alone, since the game puts items exactly on them.
 - Items can't be pushed more than 1 m from the spot the game picked.
@@ -66,7 +66,7 @@ Open OPTIONS > MOD SETTINGS > PLACEMENT NUDGE. Settings are saved in `Mods/Place
 - STEP SIZE (default 1 CM): how far one key press moves the item. Choose 1 MM, 5 MM or 1 CM.
 - NUMPAD KEYS (default on): also use the numpad keys listed above.
 - CHECK FOR OVERLAPS (default on): turns the item red and blocks placing it when a nudge pushes it into something solid. Turn it off to nudge anywhere the game allowed the first spot.
-- FINE ROTATION MODIFIER (default SHIFT): choose SHIFT, CTRL or ALT. Hold it while scrolling to turn a nudged item by the fine rotation angle instead of the normal step, even with Perfect Placement's 90 degree turns on. SHIFT still makes nudge moves 5 times bigger.
+- FINE ROTATION MODIFIER (default SHIFT): choose SHIFT or ALT. Hold it while scrolling to turn a nudged item by the fine rotation angle instead of the normal step, even with Perfect Placement's 90 degree turns on. SHIFT still makes nudge moves 5 times bigger.
 - FINE ROTATION ANGLE (default 1.0): how many degrees each scroll notch turns a nudged item while the fine rotation modifier is held. From 0.1 to 15.
 - DEBUG LOG (default off): writes nudge diagnostics to the MelonLoader log. Turn this on if something doesn't work, and include `MelonLoader/Latest.log` when you report it.
 - FORWARD, BACK, LEFT, RIGHT (defaults UP ARROW, DOWN ARROW, LEFT ARROW, RIGHT ARROW): move the item.
