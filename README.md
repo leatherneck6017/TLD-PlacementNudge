@@ -35,7 +35,7 @@ You can install this alongside [Architect](https://github.com/HAHAYOUDEAD/Archit
 
 ## Requirements
 
-- The Long Dark v2.60
+- The Long Dark (tested on v2.61)
 - MelonLoader 0.7.2
 - [ModSettings](https://github.com/DigitalzombieTLD/ModSettings)
 - Optional but recommended: [PerfectPlacement](https://www.nexusmods.com/thelongdark/mods/125) 0.39.2 or newer
